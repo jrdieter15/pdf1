@@ -1,0 +1,9 @@
+{
+  "extends": "@sveltejs/kit/tsconfig",
+  "compilerOptions": {
+    "types": ["svelte"],
+    "allowJs": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}

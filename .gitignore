@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Build outputs
+frontend/.svelte-kit/
+frontend/build/
+frontend/dist/
+
+# OS/editor
+.DS_Store
+.vscode/
